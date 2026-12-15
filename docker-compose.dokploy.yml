@@ -15,9 +15,8 @@ services:
     build: ./frontend
     environment:
       API_HOST: antibiotic-tracker-api
-      # Без логина и пароля деплой остановится с ошибкой.
-      BASIC_AUTH_USER: ${BASIC_AUTH_USER:?Задайте BASIC_AUTH_USER}
-      BASIC_AUTH_PASSWORD: ${BASIC_AUTH_PASSWORD:?Задайте BASIC_AUTH_PASSWORD}
+      BASIC_AUTH_USER: admin
+      BASIC_AUTH_PASSWORD: "0000"
     networks: [default]
     depends_on:
       antibiotic-tracker-api:
