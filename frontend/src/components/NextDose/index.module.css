@@ -1,0 +1,16 @@
+.card { display: grid; gap: 4px; padding: clamp(20px, 3vw, 32px); border-radius: var(--r-card); background: var(--ink); color: #fff; }
+.due { composes: card; background: var(--yellow); color: var(--ink); }
+.time { font-size: clamp(3rem, 8vw, 4.75rem); line-height: 1.05; font-weight: 700; letter-spacing: -.03em; }
+.drug { font-size: 1.25rem; font-weight: 600; overflow-wrap: anywhere; }
+.sub { color: #c3cce0; overflow-wrap: anywhere; }
+.due .sub { color: #463000; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.actions :focus-visible { outline-color: var(--ink); }
+.actions .take { background: var(--ink); }
+.actions .take:hover { background: #2a3759; }
+.actions .other { background: none; border-color: var(--ink); }
+.actions .other:hover { background: #ffffff59; }
+@media (max-width: 480px) {
+  .actions .take { width: 100%; }
+  .actions .other { flex: 1; }
+}
