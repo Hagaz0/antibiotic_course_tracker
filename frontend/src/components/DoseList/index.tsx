@@ -14,7 +14,7 @@ interface DoseListProps {
 export function DoseList({ title, items, now, showDay, onOpen }: DoseListProps) {
   return (
     <section>
-      <h2>{title}</h2>
+      <h2 className={styles.title}>{title}</h2>
       <ul className={styles.list}>
         {items.map((intake) => {
           const { course, dose } = intake;
